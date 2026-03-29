@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
+<title>Packing Patterns</title>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="1200" height="260" rx="26" fill="#faecd2" opacity="1"/>
+<rect x="55" y="52" width="25" height="17" rx="8" fill="#ed8456" opacity="1"/>
+<text x="96" y="68" font-size="20" font-weight="700" fill="#17483d" letter-spacing="3">TRAVEL  /  CHECKLIST</text>
+<text x="51" y="157" font-size="69" font-weight="700" fill="#17483d" letter-spacing="-2">Packing Patterns</text>
+<text x="57" y="213" font-size="21" font-weight="600" fill="#17483d" letter-spacing="2">WEB</text>
+<g transform="translate(752 0)"><circle cx="292" cy="95" r="65" fill="#ed8456" opacity="1"/><path d="M30 218L177 59L242 120L289 81L411 218Z" fill="#17483d" stroke="#17483d" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="0.31"/><path d="M27 218L148 92L234 170L315 105L414 218Z" fill="#17483d" stroke="#17483d" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><path d="M108 133L148 92L187 128L146 117L138 126L130 119Z" fill="#faecd2" stroke="#faecd2" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><path d="M276 136L315 105L350 145L315 125L307 132L300 125Z" fill="#faecd2" stroke="#faecd2" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><path d="M225 161Q261 175 222 184T218 218" fill="none" stroke="#faecd2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/></g>
+</g></svg>

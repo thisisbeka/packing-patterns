@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Packing Patterns · Собираем багаж</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="pack.js"></script>
+<script defer src="presets.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><strong><span>▲</span> Packing Patterns</strong><button id="print">Распечатать</button></header>
+<main>
+  <section class="hero">
+    <svg role="img" aria-label="Закат над снежными вершинами" viewBox="0 0 520 250" preserveAspectRatio="xMaxYMax meet">
+      <circle cx="348" cy="93" r="66" fill="#f5945e"/>
+      <path fill="#deb784" d="M50 250 225 77l106 88 164-136 25 26v195"/>
+      <path fill="#9aad99" d="M122 250l176-103 45 15 112-87 65 36v139"/>
+      <path fill="#507c70" d="M0 250 197 96l96 76L417 56l103 114v80"/>
+      <path fill="#fff7db" d="m145 137 52-41 48 38-44-14-6 11-13-7zM363 107l54-51 53 59-47-31-20 20-3-9z"/>
+      <path fill="#215247" d="M38 250q85-78 194-42t288-73v115"/>
+      <g fill="#143e37">
+        <path id="pine" d="M0 0v-13h-12l8-14h-5l9-21 9 21H4l8 14H3V0z"/>
+        <use href="#pine" x="395" y="227"/><use href="#pine" x="364" y="246"/>
+        <use href="#pine" transform="translate(428 235) scale(1.5)"/>
+        <use href="#pine" transform="translate(480 238) scale(2.1)"/>
+        <path d="M175 250q246-86 345-44v44"/>
+      </g>
+    </svg>
+    <div>
+      <small>Список багажа</small>
+      <h1 id="trip"></h1>
+      <div class="line"><span id="progress"></span><span id="weight"></span></div>
+      <progress max="100" value="0" aria-label="Упаковано"></progress>
+      <p id="balance"></p>
+    </div>
+  </section>
+  <div class="columns">
+    <section id="checklist">
+      <div class="line"><h2>Что взять</h2><label class="filter"><input type="checkbox" id="pending"> Осталось собрать</label></div>
+      <div id="groups"></div>
+    </section>
+    <aside>
+      <section>
+        <h2>Добавить вещь</h2>
+        <form id="add">
+          <label>Название<input id="name" maxlength="70" required placeholder="Например, компас"></label>
+          <label>Категория<select id="category">
+            <option>Снаряжение</option><option>Одежда</option><option>Еда и вода</option>
+            <option>Техника</option><option>Документы</option><option>Личное</option><option>Другое</option>
+          </select></label>
+          <div class="line">
+            <label>Штук<input id="count" type="number" required value="1" min="1" max="999"></label>
+            <label>Грамм за шт.<input id="grams" type="number" min="0" max="1000000" placeholder="Неизвестно"></label>
+          </div>
+          <button class="primary">＋ В список</button>
+        </form>
+        <p id="error" role="alert"></p>
+      </section>
+      <section>
+        <h2>Моя поездка</h2>
+        <form id="settings">
+          <label>Название поездки<input id="title" maxlength="40" required></label>
+          <label>Лимит багажа, кг<input id="limit" type="number" min="0.1" max="1000" step="0.1" required></label>
+          <button>Сохранить как шаблон</button>
+        </form>
+        <div class="line template"><select id="templates" aria-label="Шаблоны"></select><button id="use">Открыть</button></div>
+        <p id="notice" role="status"></p>
+      </section>
+    </aside>
+  </div>
+</main>
+<footer>Список и шаблоны хранятся в этом браузере. <span id="warning" role="alert"></span></footer>
+</body>
+</html>
